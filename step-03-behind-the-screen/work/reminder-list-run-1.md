@@ -1,4 +1,4 @@
-Used: step-02-three-deliverables/work/claude/figures.csv (open invoices as of Monday 2 November 2026) and copperleaf/policies/credit-and-collections-policy.md, version 4.0 (effective 1 March 2026), sections 5.1, 5.2 and 6.2. Run by a one-time scheduled task on 8 December 2026 (started by hand). DRAFT ONLY: nothing has been sent and no customer has been contacted.
+Used: step-02-three-deliverables/work/claude/figures.csv (open invoices as of Monday 2 November 2026) and copperleaf/policies/credit-and-collections-policy.md, version 4.0 (effective 1 March 2026), sections 5.1, 5.2 and 6.2. figures.csv as last saved on 8 December 2026 at 21:56 UTC (40 open invoices). Run by the one-time scheduled task at its scheduled time, 8 December 2026, 22:10 UTC; this replaces the list from the earlier hand-started run, which used an older figures.csv. DRAFT ONLY: nothing has been sent and no customer has been contacted.
 
 # Copperleaf Supply: draft reminder list, as of Monday 2 November 2026
 
@@ -10,7 +10,6 @@ Each overdue invoice is listed once, at the highest stage in policy 5.1 it has r
 | INV-4161 | Harbourline Hotels Group (C001) | 2026-09-05 | 1,115.12 | 58 | 45 days | Final notice, signed by the Finance Manager | Finance Manager |
 | INV-4193 | Harbourline Hotels Group (C001) | 2026-09-25 | 2,583.78 | 38 | 35 days | Phone call to the customer's accounts contact | Credit Controller |
 | INV-4196 | Pocket Espresso Bar (C009) | 2026-09-26 | 210.07 | 37 | 35 days | Phone call to the customer's accounts contact | Credit Controller |
-| INV-4197 | Westgate College Catering (C019) | 2026-09-27 | 1,395.69 | 36 | 35 days | Phone call to the customer's accounts contact | Credit Controller |
 | INV-4206 | Pocket Espresso Bar (C009) | 2026-10-04 | 129.15 | 29 | 21 days | Second reminder, with a statement of the account | Credit Controller |
 | INV-4207 | Harbourline Hotels Group (C001) | 2026-10-04 | 2,852.39 | 29 | 21 days | Second reminder, with a statement of the account | Credit Controller |
 | INV-4217 | Seven Bridges Hostel (C030) | 2026-10-14 | 341.14 | 19 | 7 days | Friendly reminder email | Credit Controller |
@@ -20,7 +19,7 @@ Each overdue invoice is listed once, at the highest stage in policy 5.1 it has r
 | INV-4231 | Westgate College Catering (C019) | 2026-10-24 | 941.00 | 9 | 7 days | Friendly reminder email | Credit Controller |
 | INV-4234 | Fig & Honey Patisserie (C025) | 2026-10-25 | 187.61 | 8 | 7 days | Friendly reminder email | Credit Controller |
 
-13 invoices: 1 at 60 days, 1 at 45, 3 at 35, 2 at 21 and 6 at 7.
+12 invoices: 1 at 60 days, 1 at 45, 2 at 35, 2 at 21 and 6 at 7.
 
 ## Left out
 
@@ -28,7 +27,6 @@ Each overdue invoice is listed once, at the highest stage in policy 5.1 it has r
 
 ## Check before anyone acts (policy 5.2: never remind on a paid, credited or disputed invoice)
 
-- **INV-4197 (Westgate):** payment PAY-9038 (2,838.61) looks like it covers INV-4197 and INV-4256 together, but it is still marked "needs a person" in Step 01 and was not applied in figures.csv. If a person approves that split, take INV-4197 off this list.
 - **INV-4220 (Riverside Deli):** payment PAY-9037 (495.46, reference "OCT STATEMENT") equals this invoice exactly but is still "needs a person" in Step 01. If a person matches it, take INV-4220 off this list.
 - **Harbourline (C001):** the hold at 60 days is a decision for the Finance Manager to approve (sections 4.3 and 11), not something this list does.
 - Every reminder is drafted from the approved templates, checked against the ledger and sent by a person (sections 5.2 and 5.3). Nothing on this list has been sent.
