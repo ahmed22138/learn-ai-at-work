@@ -67,3 +67,7 @@ The box now opens with what Amira herself must do (nothing to approve; she is to
 No figure changed.
 
 **Grade: 9.5/10, same as Round 3.** It is more precise than Round 3 (one deadline was misstated, one reminder step was missing), and each decision now has an owner and deadline Amira can read at a glance. It is not higher because the two limits from Round 3 remain: the ledger doesn't show which reminders were already sent, and this grade is from the AI that wrote the memo. A second AI's review is next.
+
+## Figures update (after Round 4)
+
+Ahmed approved three "needs a person" payments from Step 01: Westgate's 2,838.61 split across INV-4197 and INV-4256, 281.05 of Station Square's 401.05 on INV-4242 (120.00 stays unallocated), and Bluebell's 50.49 part payment on INV-4247. figures.csv was redone (36,878.25 total, 17,765.64 overdue) and the memo's figures updated to match. Westgate left the over-30-days list, so its table row and decision were removed; Station Square's refund request (possible fraud, policy 9.4) took its place in the decision box. Not re-graded.
