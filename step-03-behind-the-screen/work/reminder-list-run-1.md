@@ -29,4 +29,4 @@ Each overdue invoice is listed once, at the highest stage in policy 5.1 it has r
 
 - **INV-4220 (Riverside Deli):** payment PAY-9037 (495.46, reference "OCT STATEMENT") equals this invoice exactly but is still "needs a person" in Step 01. If a person matches it, take INV-4220 off this list.
 - **Harbourline (C001):** the hold at 60 days is a decision for the Finance Manager to approve (sections 4.3 and 11), not something this list does.
-- Every reminder is drafted from the approved templates, checked against the ledger and sent by a person (sections 5.2 and 5.3). Nothing on this list has been sent.
+- Every reminder is drafted from the approved templates, checked against the ledger and sent by a person (sections 5.2 and 5.3). Nothing on this list has been sent
