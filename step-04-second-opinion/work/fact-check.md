@@ -47,6 +47,6 @@ Version checked: bank-summary.md, total owed 36,878.25.
 
 ## Largest exposure, found yourself
 
-Customer with the largest balance: _36,878.25_  Balance: _17,765.64___  Limit in customers.csv: __17,765.64__
+Customer with the largest balance: __  Balance: ____  Limit in customers.csv: ____
 
-Checked by __Ahmed__, ______
+Checked by ____, ______
