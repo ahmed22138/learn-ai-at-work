@@ -1,0 +1,9 @@
+Amira, the short answer: if the AI company changes its product, Copperleaf loses some setup work, not its business, as long as the important things are kept in our own files.
+
+The Receivables Worker has six layers. The top two are rented: the chat where we talk to it (the channel) and the program and model that do the work (the runtime). Those belong to the vendor and will change, so we expect to set them up again: the project, the model, the file access, the schedules and the no-send settings.
+
+The layers that matter are owned, and they are plain files in our own repository: the credit policy, which is the one approved rulebook; the customer list with the credit limits; the Role Contract that says what the worker may and may not do; its procedures and checks; and the record of confirmed payments. If we moved to another vendor tomorrow, all of these would come with us unchanged, and we would re-run the same test cases before trusting it again.
+
+What we would lose today is anything that only lives inside the vendor's app: the project instructions, decisions made only in a chat, and the app's memory. The memory is fine to lose; the work would be slower, not wrong. The instructions and chat decisions are not, so we must copy them into our files now.
+
+Two owned parts are still weak. We have no single case file per matter, so where a payment or dispute stands is spread over several files, and no proper "door" that checks every action. That is why the worker only drafts and recommends today. Fixing those, not choosing a vendor, is what protects us.
