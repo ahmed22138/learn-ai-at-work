@@ -7,7 +7,7 @@
 | `work/role-contract.md` | Draft 1 of the Role Contract for the Copperleaf Receivables Worker: six headings from chapter 2.6, owner Rosa (Finance Manager), 22 actions each with one rung, Change log empty | Each heading confirmed by me in the thread on 10 December 2026; Runtime model line still [AHMED TO CONFIRM] |
 | `work/feature-choices.md` | For each of the nine Responsibilities: project, skill, research, code, connector, scheduled task, with one line why (chapter 2.4) | Claude's draft; my check against 2.4 pending |
 | `work/contract-test.md` | The four first-draft checks (all pass) and the portability question | Flags to decide: length (~1,350 words), model line, two combined authority rows. Changes table empty |
-| `work/chatgpt-contract-review.md` | The required second opinion (ChatGPT or a fresh incognito Claude chat) | **Not done yet** |
+| `work/chatgpt-contract-review.md` | The required second opinion: 25 points plus a ChatGPT section, from a fresh Claude agent that saw only the contract and the policy (not ChatGPT, not an incognito app chat) | Accepted/rejected for each point: [AHMED TO COMPLETE]; then make the accepted changes |
 
 ## Instruction 2: the quiz (chapter 2.2)
 
