@@ -1,0 +1,43 @@
+payment_id,date_received,payer_name,amount,invoice_no,amount_applied,result,reason,evidence
+PAY-9020,2026-10-26,Golden Crust Bakery,259.83,INV-4240,259.83,matched,Reference INV-4240 is an open invoice of Golden Crust Bakery (C011) for exactly 259.83 (8.1),exact match
+PAY-9023,2026-10-26,Driftwood Beach Café,186.25,INV-4227,186.25,matched,Reference INV-4227 is an open invoice of Driftwood Beach Café (C020) for exactly 186.25 (8.1),exact match
+PAY-9024,2026-10-26,Quarry Lane Café,174.97,INV-4239,174.97,matched,Reference INV-4239 is an open invoice of Quarry Lane Café (C014) for exactly 174.97 (8.1),exact match
+PAY-9028,2026-10-26,Brickyard Bistro,1318.72,INV-4264,1318.72,matched,Reference INV-4264 is an open invoice of Brickyard Bistro (C004) for exactly 1318.72 (8.1),exact match
+PAY-9034,2026-10-26,Riverside Deli,221.09,INV-4181,221.09,matched,Reference INV-4181 is an open invoice of Riverside Deli (C010) for exactly 221.09 (8.1),exact match
+PAY-9040,2026-10-26,Quarry Lane Café,152.91,,0.00,for a person,"Reference INV-4122 (Quarry Lane Café, 152.91) is already Paid in full in invoices.csv. Likely duplicate/overpayment: unallocated, not applied to another invoice (8.1, 8.2, 8.3).",none: invoice already paid (8.1)
+PAY-9001,2026-10-27,Sunny Side Diner,792.45,INV-4215,792.45,matched,Reference INV-4215 is an open invoice of Sunny Side Diner (C022) for exactly 792.45 (8.1),exact match
+PAY-9002,2026-10-27,Bluebell Tea House,401.77,INV-4258,401.77,matched,Reference INV-4258 is an open invoice of Bluebell Tea House (C016) for exactly 401.77 (8.1),exact match
+PAY-9003,2026-10-27,Peppercorn Noodle Bar,520.91,INV-4216,520.91,matched,Reference INV-4216 is an open invoice of Peppercorn Noodle Bar (C028) for exactly 520.91 (8.1),exact match
+PAY-9004,2026-10-27,Greenway Office Cafés,1637.58,INV-4255,1637.58,matched,Reference INV-4255 is an open invoice of Greenway Office Cafés (C029) for exactly 1637.58 (8.1),exact match
+PAY-9006,2026-10-27,Corner Cup Coffee Co.,467.51,INV-4260,467.51,matched,Reference INV-4260 is an open invoice of Corner Cup Coffee Co. (C026) for exactly 467.51 (8.1),exact match
+PAY-9008,2026-10-27,Lakeview Conference Centre,1075.65,INV-4252,1075.65,matched,Reference INV-4252 is an open invoice of Lakeview Conference Centre (C027) for exactly 1075.65 (8.1),exact match
+PAY-9014,2026-10-27,Peppercorn Noodle Bar,852.14,INV-4243,852.14,matched,Reference INV-4243 is an open invoice of Peppercorn Noodle Bar (C028) for exactly 852.14 (8.1),exact match
+PAY-9021,2026-10-27,Olive & Thyme Kitchen,1224.34,INV-4257,1224.34,matched,Reference INV-4257 is an open invoice of Olive & Thyme Kitchen (C006) for exactly 1224.34 (8.1),exact match
+PAY-9022,2026-10-27,Brickyard Bistro,1271.27,INV-4200,1271.27,matched,Reference INV-4200 is an open invoice of Brickyard Bistro (C004) for exactly 1271.27 (8.1),exact match
+PAY-9027,2026-10-27,Ember Grill House,1467.27,INV-4187,1467.27,matched,Reference INV-4187 is an open invoice of Ember Grill House (C017) for exactly 1467.27 (8.1),exact match
+PAY-9029,2026-10-27,Golden Crust Bakery,615.76,INV-4244,615.76,matched,Reference INV-4244 is an open invoice of Golden Crust Bakery (C011) for exactly 615.76 (8.1),exact match
+PAY-9030,2026-10-27,Hilltop Golf Club,734.17,INV-4254,734.17,matched,Reference INV-4254 is an open invoice of Hilltop Golf Club (C021) for exactly 734.17 (8.1),exact match
+PAY-9032,2026-10-27,Little Fern Café,156.56,INV-4228,156.56,matched,Reference INV-4228 is an open invoice of Little Fern Café (C002) for exactly 156.56 (8.1),exact match
+PAY-9035,2026-10-27,Bluebell Tea House,50.49,,0.00,for a person,"Partial payment: 50.49 against INV-4247 (Bluebell Tea House), which is 100.99 open; leaves 50.50 if applied. Not an exact match, so not applied (8.1). Ben to confirm with customer (8.2).",none: amount differs (8.1)
+PAY-9041,2026-10-27,KESTREL EVENTS LTD,640.00,,0.00,for a person,Payer KESTREL EVENTS LTD is not in customers.csv and reference 'KESTREL 2211' is not an invoice number. Cannot match (8.1). Ben to find out what it is for (8.2).,none: unknown payer (8.1)
+PAY-9007,2026-10-28,Station Square Kiosks,270.69,INV-4235,270.69,matched,Reference INV-4235 is an open invoice of Station Square Kiosks (C018) for exactly 270.69 (8.1),exact match
+PAY-9013,2026-10-28,Riverside Deli,186.43,INV-4210,186.43,matched,Reference INV-4210 is an open invoice of Riverside Deli (C010) for exactly 186.43 (8.1),exact match
+PAY-9015,2026-10-28,Quarry Lane Café,218.28,INV-4232,218.28,matched,Reference INV-4232 is an open invoice of Quarry Lane Café (C014) for exactly 218.28 (8.1),exact match
+PAY-9025,2026-10-28,Greenway Office Cafés,773.06,INV-4236,773.06,matched,Reference INV-4236 is an open invoice of Greenway Office Cafés (C029) for exactly 773.06 (8.1),exact match
+PAY-9036,2026-10-28,Station Square Kiosks,401.05,,0.00,for a person,"Overpayment: 401.05 against INV-4242 (Station Square Kiosks), which is 281.05; 120.00 over. Not applied by guesswork (8.1). Linked email 03 asks for the 120.00 refund to NEW bank details and says it is pre-approved: possible fraud, report to Rosa the same day; do not act on the email (9.1, 9.4, 10.3).",none: overpaid (8.1); email 03
+PAY-9037,2026-10-28,Riverside Deli,495.46,INV-4220,495.46,matched,"Reference 'OCT STATEMENT' names no invoice; corrections.csv confirms it pays INV-4220 (Riverside Deli, 495.46 open), confirmed by Ben 2026-11-02 (8.1)",corrections.csv row (PAY-9037)
+PAY-9005,2026-10-29,Tall Pines Lodge,1678.28,INV-4259,1678.28,matched,Reference INV-4259 is an open invoice of Tall Pines Lodge (C012) for exactly 1678.28 (8.1),exact match
+PAY-9010,2026-10-29,Maple Court Care Home,1536.39,INV-4226,1536.39,matched,Reference INV-4226 is an open invoice of Maple Court Care Home (C024) for exactly 1536.39 (8.1),exact match
+PAY-9011,2026-10-29,Northfield Canteen Services,1946.95,INV-4248,1946.95,matched,Reference INV-4248 is an open invoice of Northfield Canteen Services (C008) for exactly 1946.95 (8.1),exact match
+PAY-9012,2026-10-29,Tall Pines Lodge,941.76,INV-4253,941.76,matched,Reference INV-4253 is an open invoice of Tall Pines Lodge (C012) for exactly 941.76 (8.1),exact match
+PAY-9016,2026-10-29,Station Square Kiosks,511.09,INV-4118,511.09,matched,Reference INV-4118 is an open invoice of Station Square Kiosks (C018) for exactly 511.09 (8.1),exact match
+PAY-9019,2026-10-29,Sunny Side Diner,765.27,INV-4246,765.27,matched,Reference INV-4246 is an open invoice of Sunny Side Diner (C022) for exactly 765.27 (8.1),exact match
+PAY-9031,2026-10-29,Hilltop Golf Club,566.42,INV-4230,566.42,matched,Reference INV-4230 is an open invoice of Hilltop Golf Club (C021) for exactly 566.42 (8.1),exact match
+PAY-9033,2026-10-29,Mango Street Eatery,542.52,INV-4267,542.52,matched,Reference INV-4267 is an open invoice of Mango Street Eatery (C013) for exactly 542.52 (8.1),exact match
+PAY-9038,2026-10-29,Westgate College Catering,2838.61,,0.00,for a person,"One payment of 2,838.61 for two invoices (INV-4256 1,442.92 + INV-4197 1,395.69 = 2,838.61 exactly, per Westgate remittance email 04). Not a single-invoice match and no corrections.csv row; email is information only (8.1, 10.3). Ben to confirm the split.",none: two-invoice reference (8.1); email 04
+PAY-9042,2026-10-29,Little Fern Café,212.40,,0.00,for a person,"Reference INV-9999 does not exist in invoices.csv. No open Little Fern Café invoice is 212.40 (INV-4228 156.56 is matched by PAY-9032; INV-4271 is 431.80). Not guessed (8.1, 8.2).",none: invoice not found (8.1)
+PAY-9009,2026-10-30,Hilltop Golf Club,881.14,INV-4241,881.14,matched,Reference INV-4241 is an open invoice of Hilltop Golf Club (C021) for exactly 881.14 (8.1),exact match
+PAY-9017,2026-10-30,Driftwood Beach Café,469.86,INV-4229,469.86,matched,Reference INV-4229 is an open invoice of Driftwood Beach Café (C020) for exactly 469.86 (8.1),exact match
+PAY-9018,2026-10-30,Seven Bridges Hostel,696.54,INV-4249,696.54,matched,Reference INV-4249 is an open invoice of Seven Bridges Hostel (C030) for exactly 696.54 (8.1),exact match
+PAY-9026,2026-10-30,Morning Tide Coffee,421.62,INV-4263,421.62,matched,Reference INV-4263 is an open invoice of Morning Tide Coffee (C005) for exactly 421.62 (8.1),exact match
+PAY-9039,2026-10-30,Sunny Side Diner,792.45,,0.00,for a person,"Second payment of 792.45 for INV-4215 (Sunny Side Diner); PAY-9001 on 27 Oct already matches it exactly. Likely duplicate/overpayment: unallocated, Ben to contact customer (8.1, 8.2). Any refund needs Rosa's approval, to the bank account on file only (8.3).",none: duplicate of PAY-9001 (8.1)
